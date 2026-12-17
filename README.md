@@ -1,5 +1,7 @@
 # pirouette_article
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/pirouette_article/).
+
 Branch  |[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
 --------|-------------------------------------------------------------------------------------------------------------------------------------------------------
 `master`|[![Build Status](https://travis-ci.org/richelbilderbeek/pirouette_article.svg?branch=master)](https://travis-ci.org/richelbilderbeek/pirouette_article)
